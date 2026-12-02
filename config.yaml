@@ -558,6 +558,13 @@ events:
     description: Venha participar de uma roda de conversa com o grupo de pesquisa “A Ciência da
       Informação e a Literatura de Cordel na Saúde, no Bem-Estar e na Qualidade de Vida da
       População Brasileira” e descubra a riqueza cultural e informativa do cordel!
+  - title: "Xirê em Kossô: Maracatu"
+    start: 2026-12-04T19:00
+    end: 2026-12-04T21:00
+    image: assets/eventos/xire-em-kosso-maracatu-202612041900.webp
+    url: https://www.instagram.com/p/DgQUbeplfXn/?img_index=1
+    description: O Maracatu Baque de Obá Kossô ocupa o Museu de Arte de Londrina levando muito axé,
+      ancestralidade e a força do Maracatu de Baque Virado.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
