@@ -565,6 +565,15 @@ events:
     url: https://www.instagram.com/p/DgQUbeplfXn/?img_index=1
     description: O Maracatu Baque de Obá Kossô ocupa o Museu de Arte de Londrina levando muito axé,
       ancestralidade e a força do Maracatu de Baque Virado.
+  - title: "Espetáculo Olhos d’Água: Diário de uma Ausência"
+    start: 2026-12-04T18:00
+    end: 2026-12-04T19:00
+    kind: Teatro
+    image: assets/eventos/espetaculo-olhos-d-agua-diario-de-uma-ausencia-202612041800.webp
+    url: https://www.instagram.com/p/DgbKCZNBz8I/
+    description: O espetáculo é um solo de teatro documental com a atuação da atriz Camila Sena, que
+      entrelaça memória, literatura negra, ancestralidade e relatos históricos para dar voz a
+      mulheres negras cujas trajetórias foram invisibilizadas ao longo da história brasileira.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
