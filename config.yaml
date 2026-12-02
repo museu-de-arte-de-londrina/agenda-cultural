@@ -574,6 +574,14 @@ events:
     description: O espetáculo é um solo de teatro documental com a atuação da atriz Camila Sena, que
       entrelaça memória, literatura negra, ancestralidade e relatos históricos para dar voz a
       mulheres negras cujas trajetórias foram invisibilizadas ao longo da história brasileira.
+  - title: Sábado no Museu de Arte
+    start: 2026-12-05T09:00
+    end: 2026-12-05T13:00
+    image: assets/eventos/sabado-no-museu-de-arte-202612050900.webp
+    url: https://blog.londrina.pr.gov.br/?p=248119
+    description: "Um sábado de cultura para toda a família! Prestigie as exposições: Nordeste em
+      Nós, do Museu de Arte de Londrina; Literatura de Cordel, da Biblioteca Central da UEL; e A
+      Poética Transformativa, do Museu Alfredo Andersen."
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
