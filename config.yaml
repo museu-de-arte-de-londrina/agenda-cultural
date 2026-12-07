@@ -611,6 +611,13 @@ events:
     url: https://www.instagram.com/orquestrandoofuturo/
     description: Os alunos das Oficinas de Musicalização do Orquestrando o Futuro apresentam os
       resultados do trabalho desenvolvido ao longo do ano.
+  - title: Museu Educativo
+    start: 2026-12-09T10:00
+    kind: Ação Educativa
+    image: assets/eventos/museu-educativo-202612091000.webp
+    url: https://blog.londrina.pr.gov.br/?p=201456
+    description: Contação de história para alunos de escolas agendadas. Livro "Perigo na Floresta”,
+      da autora e artista plástica Cláudia Rezende Barbeiro, que trata de questões ambientais.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
