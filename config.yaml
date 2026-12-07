@@ -590,6 +590,14 @@ events:
     description: "Um sábado de cultura para toda a família! Prestigie as exposições: Nordeste em
       Nós, do Museu de Arte de Londrina; Literatura de Cordel, da Biblioteca Central da UEL; e A
       Poética Transformativa, do Museu Alfredo Andersen."
+  - title: Cantata Apoena (En)Canta
+    start: 2016-12-08T19:00
+    end: 2016-12-08T20:00
+    kind: Show Musical
+    image: assets/eventos/cantata-apoena-en-canta-201612081900.webp
+    url: https://www.instagram.com/escola.ieij/?hl=pt
+    description: Apresentação do Grupo Vocal Apoena (En)Canta. Integra a programação natalina e
+      cultural de dezembro em Londrina.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
