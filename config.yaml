@@ -604,6 +604,13 @@ events:
     image: assets/eventos/visita-mediada-202612081430.webp
     url: https://blog.londrina.pr.gov.br/?p=185462
     description: Visita mediada para os Seminaristas da Paróquia Sagrado Coração de Jesus de Londrina.
+  - title: Concerto Comemorativo Orquestrando o Futuro
+    start: 2026-12-09
+    kind: Show Musical
+    image: assets/eventos/concerto-comemorativo-orquestrando-o-futuro-20261209.webp
+    url: https://www.instagram.com/orquestrandoofuturo/
+    description: Os alunos das Oficinas de Musicalização do Orquestrando o Futuro apresentam os
+      resultados do trabalho desenvolvido ao longo do ano.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
