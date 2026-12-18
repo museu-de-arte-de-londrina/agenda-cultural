@@ -618,6 +618,14 @@ events:
     url: https://blog.londrina.pr.gov.br/?p=201456
     description: Contação de história para alunos de escolas agendadas. Livro "Perigo na Floresta”,
       da autora e artista plástica Cláudia Rezende Barbeiro, que trata de questões ambientais.
+  - title: Roller Dance
+    start: 2026-12-19T09:00
+    end: 2026-12-19T10:30
+    image: assets/eventos/roller-dance-202612190900.webp
+    url: https://www.instagram.com/p/Dg-phssRvQu/
+    description: Roller Dance representa a cultura urbana sobre rodas. O Encontro faz parte do
+      Programa Municipal de Incentivo à Cultura - PROMIC. Apresentação nas plataformas do Museu
+      de Arte de Londrina.
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
