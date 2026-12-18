@@ -626,6 +626,15 @@ events:
     description: Roller Dance representa a cultura urbana sobre rodas. O Encontro faz parte do
       Programa Municipal de Incentivo à Cultura - PROMIC. Apresentação nas plataformas do Museu
       de Arte de Londrina.
+  - title: Pocket Show Joyce Cândido
+    start: 2026-12-19T11:00
+    end: 2026-12-19T13:00
+    image: assets/eventos/pocket-show-joyce-candido-202612191100.webp
+    url: https://www.instagram.com/museudeartedelondrina/
+    description: 'Joyce Cândido abrilhanta o sábado do Museu de Arte de Londrina (PROMIC).
+      Aproveitando a visita ao espaço, o público também pode conferir as mostras "Nordeste em
+      Nós" e "A poética transformativa do Museu Alfredo Andersen: o barro, o tempo e a
+      memória".'
 links:
   - label: Programação Londrina Cultura
     url: https://londrinacultura.londrina.pr.gov.br/espaco/1/
